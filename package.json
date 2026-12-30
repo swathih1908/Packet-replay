@@ -4,6 +4,7 @@
     "main":  "index.js",
     "scripts":  {
                     "test":  "echo \"Error: no test specified\" \u0026\u0026 exit 1"
+        "build": "vite build"
                 },
     "keywords":  [
 
@@ -18,5 +19,5 @@
                          "ws":  "^8.23.4"
                      },
     "type":  "module"
-    "build": "vite build"
+    
 }
