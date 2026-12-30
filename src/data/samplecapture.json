@@ -1,0 +1,12 @@
+[
+  { "id": 1, "timestamp": 1700000001.10, "src": "192.168.1.10", "dst": "8.8.8.8", "protocol": "DNS", "length": 78, "info": "Standard query A api.example.com", "flags": [] },
+  { "id": 2, "timestamp": 1700000001.14, "src": "8.8.8.8", "dst": "192.168.1.10", "protocol": "DNS", "length": 94, "info": "Standard query response A 104.21.48.12", "flags": [] },
+  { "id": 3, "timestamp": 1700000001.20, "src": "192.168.1.10", "dst": "104.21.48.12", "protocol": "TCP", "length": 66, "info": "54210 → 443 [SYN]", "flags": ["SYN"] },
+  { "id": 4, "timestamp": 1700000001.24, "src": "104.21.48.12", "dst": "192.168.1.10", "protocol": "TCP", "length": 66, "info": "443 → 54210 [SYN, ACK]", "flags": ["SYN", "ACK"] },
+  { "id": 5, "timestamp": 1700000001.25, "src": "192.168.1.10", "dst": "104.21.48.12", "protocol": "TCP", "length": 54, "info": "54210 → 443 [ACK]", "flags": ["ACK"] },
+  { "id": 6, "timestamp": 1700000001.30, "src": "192.168.1.10", "dst": "104.21.48.12", "protocol": "TLS", "length": 517, "info": "Client Hello (SNI=api.example.com)", "flags": [] },
+  { "id": 7, "timestamp": 1700000001.42, "src": "104.21.48.12", "dst": "192.168.1.10", "protocol": "HTTP", "length": 412, "info": "200 OK (application/json)", "flags": [] },
+  { "id": 8, "timestamp": 1700000001.65, "src": "192.168.1.55", "dst": "192.168.1.10", "protocol": "TCP", "length": 60, "info": "49152 → 22 [SYN] (SSH Scan)", "flags": ["SYN"] },
+  { "id": 9, "timestamp": 1700000001.66, "src": "192.168.1.10", "dst": "192.168.1.55", "protocol": "TCP", "length": 54, "info": "22 → 49152 [RST, ACK]", "flags": ["RST", "ACK"] },
+  { "id": 10, "timestamp": 1700000001.80, "src": "192.168.1.10", "dst": "192.168.1.1", "protocol": "ICMP", "length": 74, "info": "Echo (ping) request id=0x001", "flags": [] }
+]
