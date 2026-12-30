@@ -1,0 +1,41 @@
+{
+  "captures": [
+    {
+      "id": "cap-1798607418872-cqog4",
+      "name": "test-upload.json",
+      "createdAt": "2026-12-30T05:10:18.872Z",
+      "summary": {
+        "packetCount": 2,
+        "hostCount": 3,
+        "totalBytes": 140,
+        "anomalyCount": 0
+      },
+      "packets": [
+        {
+          "id": 1,
+          "timestamp": null,
+          "src": "192.168.1.10",
+          "dst": "8.8.8.8",
+          "protocol": "DNS",
+          "length": 74,
+          "info": "Standard query",
+          "flags": [],
+          "reasons": [],
+          "isAnomaly": false
+        },
+        {
+          "id": 2,
+          "timestamp": null,
+          "src": "192.168.1.10",
+          "dst": "140.82.121.4",
+          "protocol": "TCP",
+          "length": 66,
+          "info": "SYN",
+          "flags": [],
+          "reasons": [],
+          "isAnomaly": false
+        }
+      ]
+    }
+  ]
+}
